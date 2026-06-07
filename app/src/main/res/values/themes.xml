@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.LocalisationSmartphone" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <item name="colorPrimary">#1967D2</item> <item name="colorPrimaryDark">#1557B0</item>
+
+        <item name="colorAccent">#34A853</item> <item name="android:windowBackground">#F4F6F9</item> <item name="android:statusBarColor">#1557B0</item>
+    </style>
+
+    <style name="Theme.App11GeoTracker" parent="Theme.LocalisationSmartphone" />
+
+</resources>
